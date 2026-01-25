@@ -1,5 +1,3 @@
-# Pix3lBoard User Manual
-
 ## Table of Contents
 
 1. [Introduction](#introduction)
