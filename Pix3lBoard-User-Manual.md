@@ -46,9 +46,9 @@ Pix3lBoard is a cloud-based Kanban project management tool designed specifically
 
 ## Account Management
 
-### User Registration
+### User Registration (disabled for current version)
 
-1. Click "Register" on the login page (disabled for current version)
+1. Click "Register" on the login page 
 2. Fill in your email, username, and password
 3. Submit the form and wait for admin approval
 4. You'll receive an email when your account is approved
